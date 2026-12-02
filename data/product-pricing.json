@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-02T06:42:41.547Z",
+  "source": "aws.amazon.com product pricing pages",
+  "pages": [
+    {
+      "provider": "Amazon",
+      "model_id": "Amazon Ergo-1.0",
+      "url": "https://aws.amazon.com/products/ergo/pricing/",
+      "rows": [
+        {
+          "endpoint_type": "global-cris",
+          "service_tier": "standard",
+          "execution_mode": "online",
+          "route_label": "Global Cross-region Inference",
+          "input": 1,
+          "output": 3,
+          "cache_read": 0.03,
+          "cache_write_30m": 1.25
+        },
+        {
+          "endpoint_type": "regional-cris",
+          "geo": "us",
+          "service_tier": "standard",
+          "execution_mode": "online",
+          "route_label": "US Cross-region Inference",
+          "input": 1.1,
+          "output": 3.3,
+          "cache_read": 0.033,
+          "cache_write_30m": 1.375
+        },
+        {
+          "endpoint_type": "global-cris",
+          "service_tier": "flex",
+          "execution_mode": "online",
+          "route_label": "Global Cross-region Inference",
+          "input": 1,
+          "output": 3,
+          "cache_read": 0.03,
+          "cache_write_30m": 1.25
+        },
+        {
+          "endpoint_type": "regional-cris",
+          "geo": "us",
+          "service_tier": "flex",
+          "execution_mode": "online",
+          "route_label": "US Cross-region Inference",
+          "input": 1.1,
+          "output": 3.3,
+          "cache_read": 0.033,
+          "cache_write_30m": 1.375
+        },
+        {
+          "endpoint_type": "global-cris",
+          "service_tier": "standard",
+          "execution_mode": "batch",
+          "route_label": "Global Cross-region Inference",
+          "input": 1,
+          "output": 3,
+          "cache_read": 0.03,
+          "cache_write_30m": 1.25
+        },
+        {
+          "endpoint_type": "regional-cris",
+          "geo": "us",
+          "service_tier": "standard",
+          "execution_mode": "batch",
+          "route_label": "US Cross-region Inference",
+          "input": 1.1,
+          "output": 3.3,
+          "cache_read": 0.033,
+          "cache_write_30m": 1.375
+        }
+      ]
+    }
+  ]
+}

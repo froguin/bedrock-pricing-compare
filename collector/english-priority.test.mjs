@@ -11,7 +11,13 @@ const values = (model, region, endpoint, source) => Object.fromEntries(P
   .map((p) => [p.dimension, p.price_per_1m]));
 
 test("source priority is English Pricing, English Documentation, then API", () => {
-  assert.deepEqual(snap.source_priority, ["english-pricing-page", "english-documentation", "price-list-api"]);
+  // English pages first (the Bedrock pricing page, then per-model product pages once collected),
+  // then Documentation, then the Price List API.
+  const order = snap.source_priority.filter((s) => s !== "english-product-pricing-page");
+  assert.deepEqual(order, ["english-pricing-page", "english-documentation", "price-list-api"]);
+  if (snap.source_priority.includes("english-product-pricing-page")) {
+    assert.equal(snap.source_priority.indexOf("english-product-pricing-page"), 1);
+  }
   assert.ok(snap.english_page_points > 0);
   assert.ok(snap.api_fallback_points > 0);
 });

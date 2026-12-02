@@ -248,7 +248,7 @@ const announcedModels = [...allNamed.values()].map((m) => {
 
 const merged = {
   generated_at: new Date().toISOString(),
-  source_priority: ["english-pricing-page", "english-documentation", "price-list-api"],
+  source_priority: ["english-pricing-page", "english-product-pricing-page", "english-documentation", "price-list-api"],
   english_pricing_checked_at: english.generated_at || null,
   english_documentation_checked_at: docs.generated_at || null,
   product_pricing_checked_at: product.generated_at || null,

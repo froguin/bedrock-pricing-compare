@@ -17,6 +17,7 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { extractPricingSection, extractRegionalAvailabilitySection, MODEL_CARDS_ROOT, matchProvider, parseModelCardIndex, parseProviderIndexes } from "./model-card-parse.mjs";
+import { PRODUCT_PAGES, productTablesText } from "./product-pricing.mjs";
 
 const ROOT = process.env.BPC_ROOT || join(dirname(fileURLToPath(import.meta.url)), "..");
 const STATE = join(ROOT, "data/state.json");
@@ -73,6 +74,31 @@ for (const s of SERVICES) {
     next.page = { tables_hash: hash, tables: tables.length };
   } else {
     notes.push(`pricing page tables: unchanged (${tables.length} tables)`);
+  }
+}
+
+// Per-model product pricing pages (Amazon Ergo) share priority #1 with the pricing page.
+// A fetch failure keeps the previous hash instead of failing the whole check.
+{
+  const parts = [];
+  let failed = 0;
+  for (const page of PRODUCT_PAGES) {
+    try {
+      const r = await fetch(page.url);
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const tables = productTablesText(await r.text());
+      if (!tables.length) throw new Error("no tables");
+      parts.push(`${page.url}\n${tables.join("\n")}`);
+    } catch (e) { failed++; notes.push(`product page ${page.url}: ${e.message}, previous hash kept`); }
+  }
+  if (!failed && parts.length) {
+    const hash = createHash("sha256").update(parts.join("\n")).digest("hex");
+    if (hash !== state.products?.tables_hash) {
+      // Unlike the other sources, the first sighting rebuilds: these prices are not in the dataset yet.
+      pageChanged = true;
+      notes.push(`product pricing pages: ${state.products?.tables_hash ? "CHANGED" : "first sighting"} (${parts.length} pages)`);
+      next.products = { tables_hash: hash, pages: parts.length };
+    } else notes.push(`product pricing pages: unchanged (${parts.length} pages)`);
   }
 }
 

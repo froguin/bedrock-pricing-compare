@@ -24,6 +24,7 @@ const english = read(join(ROOT, "data/english-pricing.json"), { models: [], pric
 const docs = read(join(ROOT, "data/english-docs.json"), { models: [] });
 const apiPoints = [...bed.price_points, ...abfm.price_points];
 const cards = read(join(ROOT, "data/model-card-pricing.json"), { models: [] });
+const product = read(join(ROOT, "data/product-pricing.json"), { pages: [] });
 const specialPrices = [...(bed.special_prices || []), ...(abfm.special_prices || [])];
 
 const norm = (s) => String(s || "").toLowerCase()
@@ -46,6 +47,9 @@ const apiRegions = (provider, model, endpoint) => [...new Set(apiPoints
 
 // Source-region prefixes of each Geo CRIS geography named on the pricing page and model cards.
 const GEO_SOURCE_PREFIX = { us: ["us-"], in: ["ap-south-"] };
+const docRegionsForEndpoint = (availability, endpoint) => endpoint === "in-region"
+  ? [...new Set([...(availability?.["in-region"] || []), ...(availability?.["in-region-mantle"] || [])])]
+  : (availability?.[endpoint] || []);
 const pagePoints = [];
 for (const p of english.prices || []) {
   const model = canonicalName(p.provider, p.model_id);
@@ -76,6 +80,46 @@ for (const p of english.prices || []) {
       availability_source: availabilitySource, source_url: p.source_url,
       effective_date: english.generated_at, offer_version: `english-page:${english.generated_at}`,
     });
+  }
+}
+
+// Per-model product pricing pages (Amazon Ergo today) are English pricing pages too, so they share
+// priority #1 with the Bedrock pricing page. They carry cache prices and the Flex/Batch tiers that
+// the model card does not. Regions come from Documentation, then the model card, then the API.
+const PRODUCT_DIMENSIONS = ["input", "output", "cache_read", "cache_write_30m"];
+// The Bedrock pricing page wins if it ever publishes the same key.
+const productPageKeys = new Set(pagePoints.map((p) => [p.provider, norm(p.model_id), p.endpoint_type, p.source_region,
+  p.service_tier, p.execution_mode, p.dimension, p.context_band || "standard"].join("|")));
+for (const page of product.pages || []) {
+  const model = canonicalName(page.provider, page.model_id);
+  const doc = docsFor(page.provider, model);
+  const card = cardFor(page.provider, model);
+  for (const r of page.rows || []) {
+    let regions = doc ? docRegionsForEndpoint(doc.availability, r.endpoint_type) : [];
+    let availabilitySource = "english-documentation";
+    if (!regions.length && card) { regions = docRegionsForEndpoint(card.availability, r.endpoint_type); availabilitySource = "english-model-card"; }
+    if (!regions.length) { regions = apiRegions(page.provider, model, r.endpoint_type); availabilitySource = "price-list-api"; }
+    regions = regions.filter((x) => !x.startsWith("us-gov-"));
+    if (r.endpoint_type === "regional-cris") {
+      const prefixes = GEO_SOURCE_PREFIX[r.geo || "us"] || [];
+      regions = regions.filter((x) => prefixes.some((pre) => x.startsWith(pre)));
+    }
+    for (const region of regions) for (const dimension of PRODUCT_DIMENSIONS) {
+      if (r[dimension] == null) continue;
+      const p = {
+        provider: page.provider, model_id: model, status: doc?.status || "ga",
+        endpoint_type: r.endpoint_type, source_region: region,
+        service_tier: r.service_tier, execution_mode: r.execution_mode,
+        dimension, context_band: "standard", price_per_1m: r[dimension],
+        raw_unit: "USD per 1M tokens", source: "english-product-pricing-page",
+        availability_source: availabilitySource, source_url: page.url,
+        effective_date: product.generated_at, offer_version: `product-page:${product.generated_at}`,
+      };
+      const k = [p.provider, norm(p.model_id), p.endpoint_type, p.source_region, p.service_tier, p.execution_mode, p.dimension, "standard"].join("|");
+      if (productPageKeys.has(k)) continue;
+      productPageKeys.add(k);
+      pagePoints.push(p);
+    }
   }
 }
 
@@ -207,11 +251,13 @@ const merged = {
   source_priority: ["english-pricing-page", "english-documentation", "price-list-api"],
   english_pricing_checked_at: english.generated_at || null,
   english_documentation_checked_at: docs.generated_at || null,
+  product_pricing_checked_at: product.generated_at || null,
   model_card_checked_at: cards.generated_at || null,
   offer_version: `${bed.offer_version} + ${abfm.offer_version}`,
   as_of: { AmazonBedrock: bed.offer_version, AmazonBedrockFoundationModels: abfm.offer_version },
   sources: [
     { code: "EnglishPricingPage", url: english.source, price_pairs: english.prices?.length || 0 },
+    { code: "EnglishProductPricingPages", urls: (product.pages || []).map((x) => x.url), price_rows: (product.pages || []).reduce((n, x) => n + (x.rows?.length || 0), 0) },
     { code: "EnglishDocumentation", url: docs.source, models: docs.models?.length || 0 },
     { code: "EnglishModelCards", url: cards.source || null, models: (cards.models || []).filter((m) => m.rows?.length).length, price_points: cardPoints.length },
     { code: "AmazonBedrock", version: bed.offer_version, count: bed.count },

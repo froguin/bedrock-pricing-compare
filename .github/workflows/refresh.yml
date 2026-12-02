@@ -57,6 +57,8 @@ jobs:
           cp web/pricing.json "$RUNNER_TEMP/prev-pricing.json"
           # Source 1: English Pricing page — literal prices win exact key conflicts.
           node collector/collect-english-pricing.mjs
+          # Source 1b: per-model product pricing pages (Amazon Ergo) — also literal English prices.
+          node collector/collect-product-pricing.mjs
           # Source 2: English Documentation — release and route/region availability.
           node collector/collect-english-docs.mjs
           # Source 2b: model-card Pricing sections — prices only published there (fill-only).

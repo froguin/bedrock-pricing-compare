@@ -22,13 +22,13 @@ body.awsui-dark-mode .mine-chip { color: #94afff; background: rgba(92, 127, 255,
 .top-nav-brand { display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; }
 .top-nav-logo { height: 28px; width: auto; flex-shrink: 0; border-radius: 4px; }
 .top-nav-product {
-  font-family: "Ember Modern Text UI", "Amazon Ember", "Pretendard", -apple-system, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-family: "Ember Modern Text UI", "Amazon Ember", "Freesentation", -apple-system, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   font-size: 16px; font-weight: 700; color: #ffffff;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .top-nav-aside { display: flex; align-items: center; gap: 6px; flex-shrink: 0; min-width: 0; }
 .top-nav-date {
-  font-family: "Ember Modern Text UI", "Amazon Ember", "Pretendard", -apple-system, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-family: "Ember Modern Text UI", "Amazon Ember", "Freesentation", -apple-system, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   font-size: 14px; color: #d1d5db;
   /* Wrap between the date and the time (each part stays whole) rather than
      clipping with an ellipsis when the bar gets narrow. */

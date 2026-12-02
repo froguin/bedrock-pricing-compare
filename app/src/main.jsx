@@ -1,9 +1,10 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 // index-base.css = global styles WITHOUT the bundled Open Sans faces: we set
-// Ember Modern / Amazon Ember + Pretendard, so inlining 8 unused font files would only add weight.
+// Ember Modern / Amazon Ember + Freesentation (CDN), so inlining 8 unused font files would only add weight.
 import "@cloudscape-design/global-styles/index-base.css";
 import "./ember-modern.css";
+import "./freesentation.css";
 import "./app.css";
 import { applyTheme } from "@cloudscape-design/components/theming";
 import { applyDensity, Density } from "@cloudscape-design/global-styles";
@@ -30,8 +31,8 @@ applyTheme({
   theme: {
     tokens: {
       // Ember Modern Text UI is embedded (src/ember-modern.css); Amazon Ember
-      // and Pretendard follow for missing glyphs (Hangul).
-      fontFamilyBase: '"Ember Modern Text UI", "Amazon Ember", "Pretendard", -apple-system, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif',
+      // and Freesentation (src/freesentation.css, CDN) follow for missing glyphs (Hangul).
+      fontFamilyBase: '"Ember Modern Text UI", "Amazon Ember", "Freesentation", -apple-system, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif',
       // surfaces
       colorBackgroundLayoutMain: ld(N[100], "#100f0d"),
       colorBackgroundContainerContent: ld("#ffffff", "#161512"),

@@ -226,8 +226,14 @@ for (const p of pagePoints) {
     conflicts.push({ key: key(p), english_price: p.price_per_1m, api_prices });
   }
 }
+// A product page names its cache-write window ("Cache write 30 minutes"). The offer file books the
+// same SKU as a generic cache write that parses as cache_write_5m, which would show a second,
+// mislabeled cache-write price for the route. Where the product page prices cache writes, it wins.
+const productCacheWriteRoutes = new Set(pagePoints
+  .filter((p) => p.source === "english-product-pricing-page" && /^cache_write/.test(p.dimension)).map(routeKey));
 // Page first: remove exact API keys the page publishes, then append page points.
-const apiFallback = documentedApi.filter((p) => !pageKeys.has(key(p)));
+const apiFallback = documentedApi.filter((p) => !pageKeys.has(key(p))
+  && !(/^cache_write/.test(p.dimension) && productCacheWriteRoutes.has(routeKey(p))));
 const pricePoints = [...pagePoints, ...cardPoints, ...apiFallback];
 
 const priced = new Set(pricePoints.filter((p) => /^(input|output)$/.test(p.dimension)).map((p) => id(p.provider, p.model_id)));

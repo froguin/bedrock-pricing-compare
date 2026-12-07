@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:42:42.960Z",
+  "generated_at": "2026-12-07T23:35:23.998Z",
   "source": "docs.aws.amazon.com model-card pages",
   "providers": [
     "AI21 Labs",
@@ -116,7 +116,7 @@
     {
       "provider": "Z AI",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-zai.html",
-      "cards": 4
+      "cards": 5
     }
   ],
   "models": [
@@ -2380,24 +2380,7 @@
         ]
       },
       "rows": [],
-      "skipped": [
-        {
-          "reason": "unrecognised inference option",
-          "label": "Geo (US)"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Global"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Geo (US)"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Global"
-        }
-      ]
+      "skipped": []
     },
     {
       "provider": "OpenAI",
@@ -2511,24 +2494,7 @@
         ]
       },
       "rows": [],
-      "skipped": [
-        {
-          "reason": "unrecognised inference option",
-          "label": "Geo (US)"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Global"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Geo (US)"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Global"
-        }
-      ]
+      "skipped": []
     },
     {
       "provider": "OpenAI",
@@ -2816,24 +2782,7 @@
         ]
       },
       "rows": [],
-      "skipped": [
-        {
-          "reason": "unrecognised inference option",
-          "label": "Geo (US)"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Global"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Geo (US)"
-        },
-        {
-          "reason": "unrecognised inference option",
-          "label": "Global"
-        }
-      ]
+      "skipped": []
     },
     {
       "provider": "DeepSeek",
@@ -3105,6 +3054,53 @@
         "global-cris": []
       },
       "rows": [],
+      "skipped": []
+    },
+    {
+      "provider": "Z AI",
+      "model_id": "GLM 5.4",
+      "doc_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html",
+      "has_pricing_section": true,
+      "refers_to_pricing_page": false,
+      "has_regional_availability": false,
+      "availability": {
+        "in-region": [],
+        "in-region-mantle": [],
+        "regional-cris": [],
+        "global-cris": []
+      },
+      "rows": [
+        {
+          "scope": "commercial",
+          "regions": [],
+          "tier": "standard",
+          "band": "standard",
+          "context_threshold": null,
+          "option": "Global CRIS",
+          "endpoint": "global-cris",
+          "region_hint": null,
+          "geo": null,
+          "input": 1.4,
+          "cache_write": 1.75,
+          "cache_read": 0.26,
+          "output": 4.4
+        },
+        {
+          "scope": "commercial",
+          "regions": [],
+          "tier": "standard",
+          "band": "standard",
+          "context_threshold": null,
+          "option": "US CRIS",
+          "endpoint": "regional-cris",
+          "region_hint": null,
+          "geo": "us",
+          "input": 1.54,
+          "cache_write": 1.925,
+          "cache_read": 0.286,
+          "output": 4.84
+        }
+      ],
       "skipped": []
     },
     {

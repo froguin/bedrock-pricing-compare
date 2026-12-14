@@ -1,12 +1,12 @@
 {
   "offer": {
     "AmazonBedrock": {
-      "version": "20261204184017",
-      "etag": "\"10f9d63dc76e41363724fda1d3e48b02\""
+      "version": "20261211204013",
+      "etag": "\"fef5c0e2fe52cc47e7556c41b8f9d7b1\""
     },
     "AmazonBedrockFoundationModels": {
-      "version": "20261203074512",
-      "etag": "\"5a071032b165d318cd07494d4b0ca2e4\""
+      "version": "20261212000453",
+      "etag": "\"8b40abc4bd52a80ad058cfd37760c166\""
     }
   },
   "page": {
@@ -18,8 +18,8 @@
     "tables": 154
   },
   "cards": {
-    "pricing_hash": "5fe0830718d7bb038b9a9971a4724eb736155c9ce55e45e146938a6387813bd8",
-    "cards": 148,
+    "pricing_hash": "40f6a1dd2bca946fc9a97e58149d68b4bcae330f55afa576e274d7859cbfcf3b",
+    "cards": 149,
     "indexes": 19
   },
   "products": {

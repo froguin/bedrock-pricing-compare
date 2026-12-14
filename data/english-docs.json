@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:35:22.542Z",
+  "generated_at": "2026-12-14T03:20:42.242Z",
   "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
   "models": [
     {
@@ -1616,6 +1616,8 @@
           "us-gov-west-1"
         ],
         "regional-cris": [
+          "ap-northeast-1",
+          "ap-northeast-3",
           "ap-southeast-2",
           "ap-southeast-4",
           "ca-central-1",

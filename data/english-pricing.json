@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T23:35:22.233Z",
+  "generated_at": "2026-12-21T03:21:09.797Z",
   "source": "https://aws.amazon.com/bedrock/pricing/",
-  "table_count": 173,
+  "table_count": 171,
   "static_table_count": 72,
   "models": [
     {
@@ -277,7 +277,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 43
+      "table_index": 41
     },
     {
       "provider": "DeepSeek",
@@ -297,7 +297,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 44
+      "table_index": 42
     },
     {
       "provider": "DeepSeek",
@@ -313,7 +313,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 45
+      "table_index": 43
     },
     {
       "provider": "DeepSeek",
@@ -329,7 +329,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 45
+      "table_index": 43
     },
     {
       "provider": "DeepSeek",
@@ -345,7 +345,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 47
+      "table_index": 45
     },
     {
       "provider": "DeepSeek",
@@ -361,7 +361,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 49
+      "table_index": 47
     },
     {
       "provider": "Google",
@@ -379,7 +379,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 50
+      "table_index": 48
     },
     {
       "provider": "Google",
@@ -397,7 +397,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 50
+      "table_index": 48
     },
     {
       "provider": "Google",
@@ -415,7 +415,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 50
+      "table_index": 48
     },
     {
       "provider": "Google",
@@ -433,7 +433,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 50
+      "table_index": 48
     },
     {
       "provider": "Google",
@@ -451,7 +451,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 50
+      "table_index": 48
     },
     {
       "provider": "Google",
@@ -469,7 +469,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 50
+      "table_index": 48
     },
     {
       "provider": "Google",
@@ -485,7 +485,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 51
+      "table_index": 49
     },
     {
       "provider": "Google",
@@ -501,7 +501,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 51
+      "table_index": 49
     },
     {
       "provider": "Google",
@@ -517,7 +517,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 51
+      "table_index": 49
     },
     {
       "provider": "Google",
@@ -535,7 +535,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 52
+      "table_index": 50
     },
     {
       "provider": "Google",
@@ -553,7 +553,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 52
+      "table_index": 50
     },
     {
       "provider": "Google",
@@ -571,7 +571,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 52
+      "table_index": 50
     },
     {
       "provider": "Google",
@@ -588,7 +588,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 53
+      "table_index": 51
     },
     {
       "provider": "Google",
@@ -605,7 +605,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 53
+      "table_index": 51
     },
     {
       "provider": "Google",
@@ -622,7 +622,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 53
+      "table_index": 51
     },
     {
       "provider": "Google",
@@ -638,7 +638,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 54
+      "table_index": 52
     },
     {
       "provider": "Google",
@@ -654,7 +654,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 54
+      "table_index": 52
     },
     {
       "provider": "Google",
@@ -670,7 +670,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 54
+      "table_index": 52
     },
     {
       "provider": "Google",
@@ -686,7 +686,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 55
+      "table_index": 53
     },
     {
       "provider": "Google",
@@ -702,7 +702,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 55
+      "table_index": 53
     },
     {
       "provider": "Google",
@@ -718,7 +718,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 55
+      "table_index": 53
     },
     {
       "provider": "Google",
@@ -732,7 +732,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 56
+      "table_index": 54
     },
     {
       "provider": "Google",
@@ -746,7 +746,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 56
+      "table_index": 54
     },
     {
       "provider": "Meta",
@@ -763,7 +763,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 67
+      "table_index": 65
     },
     {
       "provider": "Meta",
@@ -780,7 +780,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 67
+      "table_index": 65
     },
     {
       "provider": "MiniMax AI",
@@ -798,7 +798,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 70
+      "table_index": 68
     },
     {
       "provider": "MiniMax AI",
@@ -816,7 +816,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 70
+      "table_index": 68
     },
     {
       "provider": "MiniMax AI",
@@ -834,7 +834,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 70
+      "table_index": 68
     },
     {
       "provider": "MiniMax AI",
@@ -852,7 +852,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 71
+      "table_index": 69
     },
     {
       "provider": "MiniMax AI",
@@ -870,7 +870,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 71
+      "table_index": 69
     },
     {
       "provider": "MiniMax AI",
@@ -888,7 +888,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 71
+      "table_index": 69
     },
     {
       "provider": "MiniMax AI",
@@ -905,7 +905,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 72
+      "table_index": 70
     },
     {
       "provider": "MiniMax AI",
@@ -922,7 +922,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 72
+      "table_index": 70
     },
     {
       "provider": "MiniMax AI",
@@ -939,7 +939,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 72
+      "table_index": 70
     },
     {
       "provider": "MiniMax AI",
@@ -955,7 +955,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 73
+      "table_index": 71
     },
     {
       "provider": "MiniMax AI",
@@ -971,7 +971,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 73
+      "table_index": 71
     },
     {
       "provider": "MiniMax AI",
@@ -987,7 +987,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 73
+      "table_index": 71
     },
     {
       "provider": "MiniMax AI",
@@ -1005,7 +1005,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 74
+      "table_index": 72
     },
     {
       "provider": "MiniMax AI",
@@ -1023,7 +1023,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 74
+      "table_index": 72
     },
     {
       "provider": "MiniMax AI",
@@ -1039,7 +1039,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 75
+      "table_index": 73
     },
     {
       "provider": "MiniMax AI",
@@ -1055,7 +1055,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 75
+      "table_index": 73
     },
     {
       "provider": "MiniMax AI",
@@ -1071,7 +1071,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 75
+      "table_index": 73
     },
     {
       "provider": "Mistral AI",
@@ -1089,7 +1089,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1107,7 +1107,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1125,7 +1125,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1143,7 +1143,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1161,7 +1161,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1179,7 +1179,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1197,7 +1197,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1215,7 +1215,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 77
+      "table_index": 75
     },
     {
       "provider": "Mistral AI",
@@ -1231,7 +1231,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1247,7 +1247,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1263,7 +1263,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1279,7 +1279,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1295,7 +1295,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1311,7 +1311,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1327,7 +1327,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1343,7 +1343,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 78
+      "table_index": 76
     },
     {
       "provider": "Mistral AI",
@@ -1360,7 +1360,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1377,7 +1377,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1394,7 +1394,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1411,7 +1411,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1428,7 +1428,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1445,7 +1445,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1462,7 +1462,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1479,7 +1479,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 79
+      "table_index": 77
     },
     {
       "provider": "Mistral AI",
@@ -1496,7 +1496,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1513,7 +1513,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1530,7 +1530,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1547,7 +1547,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1564,7 +1564,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1581,7 +1581,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1598,7 +1598,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 80
+      "table_index": 78
     },
     {
       "provider": "Mistral AI",
@@ -1614,7 +1614,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1630,7 +1630,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1646,7 +1646,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1662,7 +1662,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1678,7 +1678,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1694,7 +1694,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1710,7 +1710,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 81
+      "table_index": 79
     },
     {
       "provider": "Mistral AI",
@@ -1726,7 +1726,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1742,7 +1742,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1758,7 +1758,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1774,7 +1774,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1790,7 +1790,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1806,7 +1806,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1822,7 +1822,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1838,7 +1838,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 82
+      "table_index": 80
     },
     {
       "provider": "Mistral AI",
@@ -1856,7 +1856,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 83
+      "table_index": 81
     },
     {
       "provider": "Moonshot AI",
@@ -1870,7 +1870,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 84
+      "table_index": 82
     },
     {
       "provider": "Moonshot AI",
@@ -1885,7 +1885,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 84
+      "table_index": 82
     },
     {
       "provider": "Moonshot AI",
@@ -1900,7 +1900,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 84
+      "table_index": 82
     },
     {
       "provider": "Moonshot AI",
@@ -1914,7 +1914,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 85
+      "table_index": 83
     },
     {
       "provider": "Moonshot AI",
@@ -1929,7 +1929,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 85
+      "table_index": 83
     },
     {
       "provider": "Moonshot AI",
@@ -1947,7 +1947,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 86
+      "table_index": 84
     },
     {
       "provider": "Moonshot AI",
@@ -1965,7 +1965,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 86
+      "table_index": 84
     },
     {
       "provider": "Moonshot AI",
@@ -1981,7 +1981,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 87
+      "table_index": 85
     },
     {
       "provider": "Moonshot AI",
@@ -1997,7 +1997,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 87
+      "table_index": 85
     },
     {
       "provider": "Moonshot AI",
@@ -2014,7 +2014,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 88
+      "table_index": 86
     },
     {
       "provider": "Moonshot AI",
@@ -2031,7 +2031,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 88
+      "table_index": 86
     },
     {
       "provider": "Moonshot AI",
@@ -2048,7 +2048,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 89
+      "table_index": 87
     },
     {
       "provider": "Moonshot AI",
@@ -2064,7 +2064,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 90
+      "table_index": 88
     },
     {
       "provider": "Moonshot AI",
@@ -2080,7 +2080,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 90
+      "table_index": 88
     },
     {
       "provider": "NVIDIA",
@@ -2098,7 +2098,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 91
+      "table_index": 89
     },
     {
       "provider": "NVIDIA",
@@ -2116,7 +2116,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 91
+      "table_index": 89
     },
     {
       "provider": "NVIDIA",
@@ -2134,7 +2134,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 91
+      "table_index": 89
     },
     {
       "provider": "NVIDIA",
@@ -2152,7 +2152,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 91
+      "table_index": 89
     },
     {
       "provider": "NVIDIA",
@@ -2169,7 +2169,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 92
+      "table_index": 90
     },
     {
       "provider": "NVIDIA",
@@ -2186,7 +2186,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 92
+      "table_index": 90
     },
     {
       "provider": "NVIDIA",
@@ -2203,7 +2203,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 92
+      "table_index": 90
     },
     {
       "provider": "NVIDIA",
@@ -2220,7 +2220,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 92
+      "table_index": 90
     },
     {
       "provider": "NVIDIA",
@@ -2237,7 +2237,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 94
+      "table_index": 92
     },
     {
       "provider": "NVIDIA",
@@ -2254,7 +2254,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 94
+      "table_index": 92
     },
     {
       "provider": "NVIDIA",
@@ -2271,7 +2271,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 94
+      "table_index": 92
     },
     {
       "provider": "NVIDIA",
@@ -2288,7 +2288,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 94
+      "table_index": 92
     },
     {
       "provider": "NVIDIA",
@@ -2304,7 +2304,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 96
+      "table_index": 94
     },
     {
       "provider": "NVIDIA",
@@ -2320,7 +2320,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 96
+      "table_index": 94
     },
     {
       "provider": "NVIDIA",
@@ -2336,7 +2336,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 96
+      "table_index": 94
     },
     {
       "provider": "NVIDIA",
@@ -2352,7 +2352,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 96
+      "table_index": 94
     },
     {
       "provider": "NVIDIA",
@@ -2370,7 +2370,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 97
+      "table_index": 95
     },
     {
       "provider": "OpenAI",
@@ -2386,7 +2386,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 99
+      "table_index": 97
     },
     {
       "provider": "OpenAI",
@@ -2402,7 +2402,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 99
+      "table_index": 97
     },
     {
       "provider": "OpenAI",
@@ -2418,7 +2418,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 101
+      "table_index": 99
     },
     {
       "provider": "OpenAI",
@@ -2434,6 +2434,38 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "table_index": 99
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-oss-20b",
+      "input": 0.0361,
+      "output": 0.1545,
+      "endpoint_type": "in-region",
+      "regions": [
+        "ap-southeast-2"
+      ],
+      "service_tier": "flex",
+      "execution_mode": "online",
+      "context_band": "standard",
+      "status": "ga",
+      "source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "table_index": 101
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-oss-120b",
+      "input": 0.0773,
+      "output": 0.309,
+      "endpoint_type": "in-region",
+      "regions": [
+        "ap-southeast-2"
+      ],
+      "service_tier": "flex",
+      "execution_mode": "online",
+      "context_band": "standard",
+      "status": "ga",
+      "source_url": "https://aws.amazon.com/bedrock/pricing/",
       "table_index": 101
     },
     {
@@ -2445,44 +2477,12 @@
       "regions": [
         "ap-southeast-2"
       ],
-      "service_tier": "flex",
-      "execution_mode": "online",
-      "context_band": "standard",
-      "status": "ga",
-      "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 103
-    },
-    {
-      "provider": "OpenAI",
-      "model_id": "gpt-oss-120b",
-      "input": 0.0773,
-      "output": 0.309,
-      "endpoint_type": "in-region",
-      "regions": [
-        "ap-southeast-2"
-      ],
-      "service_tier": "flex",
-      "execution_mode": "online",
-      "context_band": "standard",
-      "status": "ga",
-      "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 103
-    },
-    {
-      "provider": "OpenAI",
-      "model_id": "gpt-oss-20b",
-      "input": 0.0361,
-      "output": 0.1545,
-      "endpoint_type": "in-region",
-      "regions": [
-        "ap-southeast-2"
-      ],
       "service_tier": "standard",
       "execution_mode": "batch",
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 105
+      "table_index": 103
     },
     {
       "provider": "OpenAI",
@@ -2498,7 +2498,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 105
+      "table_index": 103
     },
     {
       "provider": "OpenAI",
@@ -2516,7 +2516,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 107
+      "table_index": 105
     },
     {
       "provider": "OpenAI",
@@ -2534,7 +2534,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 107
+      "table_index": 105
     },
     {
       "provider": "OpenAI",
@@ -2552,7 +2552,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 108
+      "table_index": 106
     },
     {
       "provider": "OpenAI",
@@ -2570,7 +2570,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 108
+      "table_index": 106
     },
     {
       "provider": "OpenAI",
@@ -2587,7 +2587,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 109
+      "table_index": 107
     },
     {
       "provider": "OpenAI",
@@ -2604,7 +2604,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 109
+      "table_index": 107
     },
     {
       "provider": "OpenAI",
@@ -2620,7 +2620,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 110
+      "table_index": 108
     },
     {
       "provider": "OpenAI",
@@ -2636,7 +2636,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 110
+      "table_index": 108
     },
     {
       "provider": "OpenAI",
@@ -2652,7 +2652,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 111
+      "table_index": 109
     },
     {
       "provider": "OpenAI",
@@ -2668,7 +2668,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 111
+      "table_index": 109
     },
     {
       "provider": "Qwen",
@@ -2684,7 +2684,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 113
+      "table_index": 111
     },
     {
       "provider": "Qwen",
@@ -2700,7 +2700,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 113
+      "table_index": 111
     },
     {
       "provider": "Qwen",
@@ -2716,7 +2716,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 113
+      "table_index": 111
     },
     {
       "provider": "Qwen",
@@ -2732,7 +2732,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 115
+      "table_index": 113
     },
     {
       "provider": "Qwen",
@@ -2748,7 +2748,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 115
+      "table_index": 113
     },
     {
       "provider": "Qwen",
@@ -2764,6 +2764,54 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "table_index": 113
+    },
+    {
+      "provider": "Qwen",
+      "model_id": "Qwen3 Coder 30B A3B",
+      "input": 0.0773,
+      "output": 0.309,
+      "endpoint_type": "in-region",
+      "regions": [
+        "ap-southeast-2"
+      ],
+      "service_tier": "flex",
+      "execution_mode": "online",
+      "context_band": "standard",
+      "status": "ga",
+      "source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "table_index": 115
+    },
+    {
+      "provider": "Qwen",
+      "model_id": "Qwen3 32B",
+      "input": 0.0773,
+      "output": 0.309,
+      "endpoint_type": "in-region",
+      "regions": [
+        "ap-southeast-2"
+      ],
+      "service_tier": "flex",
+      "execution_mode": "online",
+      "context_band": "standard",
+      "status": "ga",
+      "source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "table_index": 115
+    },
+    {
+      "provider": "Qwen",
+      "model_id": "Qwen3 235B A22B 2507",
+      "input": 0.1133,
+      "output": 0.4532,
+      "endpoint_type": "in-region",
+      "regions": [
+        "ap-southeast-2"
+      ],
+      "service_tier": "flex",
+      "execution_mode": "online",
+      "context_band": "standard",
+      "status": "ga",
+      "source_url": "https://aws.amazon.com/bedrock/pricing/",
       "table_index": 115
     },
     {
@@ -2775,60 +2823,12 @@
       "regions": [
         "ap-southeast-2"
       ],
-      "service_tier": "flex",
-      "execution_mode": "online",
-      "context_band": "standard",
-      "status": "ga",
-      "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 117
-    },
-    {
-      "provider": "Qwen",
-      "model_id": "Qwen3 32B",
-      "input": 0.0773,
-      "output": 0.309,
-      "endpoint_type": "in-region",
-      "regions": [
-        "ap-southeast-2"
-      ],
-      "service_tier": "flex",
-      "execution_mode": "online",
-      "context_band": "standard",
-      "status": "ga",
-      "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 117
-    },
-    {
-      "provider": "Qwen",
-      "model_id": "Qwen3 235B A22B 2507",
-      "input": 0.1133,
-      "output": 0.4532,
-      "endpoint_type": "in-region",
-      "regions": [
-        "ap-southeast-2"
-      ],
-      "service_tier": "flex",
-      "execution_mode": "online",
-      "context_band": "standard",
-      "status": "ga",
-      "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 117
-    },
-    {
-      "provider": "Qwen",
-      "model_id": "Qwen3 Coder 30B A3B",
-      "input": 0.0773,
-      "output": 0.309,
-      "endpoint_type": "in-region",
-      "regions": [
-        "ap-southeast-2"
-      ],
       "service_tier": "standard",
       "execution_mode": "batch",
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 119
+      "table_index": 117
     },
     {
       "provider": "Qwen",
@@ -2844,7 +2844,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 119
+      "table_index": 117
     },
     {
       "provider": "Qwen",
@@ -2860,7 +2860,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 119
+      "table_index": 117
     },
     {
       "provider": "Qwen",
@@ -2878,7 +2878,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 121
+      "table_index": 119
     },
     {
       "provider": "Qwen",
@@ -2896,7 +2896,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 121
+      "table_index": 119
     },
     {
       "provider": "Qwen",
@@ -2914,7 +2914,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 121
+      "table_index": 119
     },
     {
       "provider": "Qwen",
@@ -2932,7 +2932,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 122
+      "table_index": 120
     },
     {
       "provider": "Qwen",
@@ -2950,7 +2950,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 122
+      "table_index": 120
     },
     {
       "provider": "Qwen",
@@ -2968,7 +2968,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 122
+      "table_index": 120
     },
     {
       "provider": "Qwen",
@@ -2985,7 +2985,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 123
+      "table_index": 121
     },
     {
       "provider": "Qwen",
@@ -3002,7 +3002,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 123
+      "table_index": 121
     },
     {
       "provider": "Qwen",
@@ -3019,7 +3019,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 123
+      "table_index": 121
     },
     {
       "provider": "Qwen",
@@ -3035,7 +3035,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 124
+      "table_index": 122
     },
     {
       "provider": "Qwen",
@@ -3051,7 +3051,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 124
+      "table_index": 122
     },
     {
       "provider": "Qwen",
@@ -3067,7 +3067,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 124
+      "table_index": 122
     },
     {
       "provider": "Qwen",
@@ -3084,7 +3084,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 125
+      "table_index": 123
     },
     {
       "provider": "Qwen",
@@ -3100,7 +3100,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 126
+      "table_index": 124
     },
     {
       "provider": "Qwen",
@@ -3116,7 +3116,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 126
+      "table_index": 124
     },
     {
       "provider": "Qwen",
@@ -3132,7 +3132,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 126
+      "table_index": 124
     },
     {
       "provider": "Writer",
@@ -3146,7 +3146,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 131
+      "table_index": 129
     },
     {
       "provider": "Writer",
@@ -3160,7 +3160,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 131
+      "table_index": 129
     },
     {
       "provider": "Writer",
@@ -3174,7 +3174,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 131
+      "table_index": 129
     },
     {
       "provider": "Z AI",
@@ -3188,7 +3188,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 132
+      "table_index": 130
     },
     {
       "provider": "Z AI",
@@ -3203,7 +3203,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 132
+      "table_index": 130
     },
     {
       "provider": "Z AI",
@@ -3217,7 +3217,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 133
+      "table_index": 131
     },
     {
       "provider": "Z AI",
@@ -3232,7 +3232,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 133
+      "table_index": 131
     },
     {
       "provider": "Z AI",
@@ -3250,7 +3250,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 134
+      "table_index": 132
     },
     {
       "provider": "Z AI",
@@ -3270,7 +3270,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 135
+      "table_index": 133
     },
     {
       "provider": "Z AI",
@@ -3286,7 +3286,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 136
+      "table_index": 134
     },
     {
       "provider": "Z AI",
@@ -3302,7 +3302,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 137
+      "table_index": 135
     },
     {
       "provider": "Z AI",
@@ -3320,7 +3320,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 138
+      "table_index": 136
     },
     {
       "provider": "Z AI",
@@ -3340,7 +3340,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 139
+      "table_index": 137
     },
     {
       "provider": "Z AI",
@@ -3356,7 +3356,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 140
+      "table_index": 138
     },
     {
       "provider": "Z AI",
@@ -3374,7 +3374,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 141
+      "table_index": 139
     },
     {
       "provider": "Z AI",
@@ -3392,7 +3392,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 141
+      "table_index": 139
     },
     {
       "provider": "Z AI",
@@ -3415,7 +3415,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 142
+      "table_index": 140
     },
     {
       "provider": "Z AI",
@@ -3436,7 +3436,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 143
+      "table_index": 141
     },
     {
       "provider": "Z AI",
@@ -3452,7 +3452,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 144
+      "table_index": 142
     },
     {
       "provider": "Z AI",
@@ -3468,7 +3468,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 144
+      "table_index": 142
     },
     {
       "provider": "Z AI",
@@ -3484,7 +3484,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 145
+      "table_index": 143
     },
     {
       "provider": "Z AI",
@@ -3500,7 +3500,7 @@
       "context_band": "standard",
       "status": "ga",
       "source_url": "https://aws.amazon.com/bedrock/pricing/",
-      "table_index": 145
+      "table_index": 143
     }
   ]
 }

@@ -5,20 +5,20 @@
       "etag": "\"fef5c0e2fe52cc47e7556c41b8f9d7b1\""
     },
     "AmazonBedrockFoundationModels": {
-      "version": "20261212000453",
-      "etag": "\"8b40abc4bd52a80ad058cfd37760c166\""
+      "version": "20261218213014",
+      "etag": "\"4a0fc86c20960d9d1c3ff2e4191c6089\""
     }
   },
   "page": {
-    "tables_hash": "826a29db5e419f4bf319dffbef2d7488685897b25d8a4169cd73f30c3b0220cc",
-    "tables": 173
+    "tables_hash": "20cc1477395ffb30f62579a9e0d4e77d0f309f313fa47a9d4d7404cf247ead99",
+    "tables": 171
   },
   "docs": {
     "tables_hash": "7ac8020b1e6301953ae293c399c9d8203b04d0ed090c129beb7a19c675a0307e",
     "tables": 154
   },
   "cards": {
-    "pricing_hash": "40f6a1dd2bca946fc9a97e58149d68b4bcae330f55afa576e274d7859cbfcf3b",
+    "pricing_hash": "6e388a6153d4d8ac0c3810961edfd3778ab4608bf884fea7c5f7a0659b8ea7d5",
     "cards": 149,
     "indexes": 19
   },

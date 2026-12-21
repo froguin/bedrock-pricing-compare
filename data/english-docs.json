@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:20:42.242Z",
+  "generated_at": "2026-12-21T03:21:10.121Z",
   "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
   "models": [
     {
@@ -726,13 +726,17 @@
       "doc_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html",
       "status": "ga",
       "availability": {
-        "in-region": [],
+        "in-region": [
+          "eu-west-2"
+        ],
         "in-region-mantle": [
           "us-gov-west-1"
         ],
         "regional-cris": [
           "ap-northeast-1",
           "ap-northeast-3",
+          "ap-south-1",
+          "ap-south-2",
           "ap-southeast-2",
           "ap-southeast-4",
           "ca-central-1",
@@ -1282,6 +1286,7 @@
       "status": "ga",
       "availability": {
         "in-region": [
+          "ap-northeast-2",
           "eu-west-2"
         ],
         "in-region-mantle": [
@@ -1611,7 +1616,9 @@
       "doc_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html",
       "status": "ga",
       "availability": {
-        "in-region": [],
+        "in-region": [
+          "eu-west-2"
+        ],
         "in-region-mantle": [
           "us-gov-west-1"
         ],

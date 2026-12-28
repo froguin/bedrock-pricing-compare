@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "as_of": {
-    "AmazonBedrock": "20261211204013",
-    "AmazonBedrockFoundationModels": "20261218213014"
+    "AmazonBedrock": "20261223182958",
+    "AmazonBedrockFoundationModels": "20261222182239"
   },
   "models": {
     "AI21 Labs\u0001Jamba 1.5 Large": {
@@ -10,7 +10,7 @@
       "model_id": "Jamba 1.5 Large",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -32,7 +32,7 @@
       "model_id": "Jamba 1.5 Mini",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -54,7 +54,7 @@
       "model_id": "Jamba-Instruct",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -76,7 +76,7 @@
       "model_id": "Jurassic-2 Mid",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -100,7 +100,7 @@
       "model_id": "Jurassic-2 Ultra",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -124,7 +124,7 @@
       "model_id": "Amazon Ergo 1.0",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -207,7 +207,7 @@
       "model_id": "Nova 2.0 Lite",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -280,7 +280,7 @@
       "model_id": "Nova 2.0 Omni",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -355,7 +355,7 @@
       "model_id": "Nova 2.0 Pro",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -426,7 +426,7 @@
       "model_id": "Nova 2.5 Sonic",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -454,7 +454,7 @@
       "model_id": "Nova Lite",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -515,7 +515,7 @@
       "model_id": "Nova Micro",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -570,7 +570,7 @@
       "model_id": "Nova Premier",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -596,7 +596,7 @@
       "model_id": "Nova Pro",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -665,7 +665,7 @@
       "model_id": "Nova Pro Latency Optimized",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -691,7 +691,7 @@
       "model_id": "Nova Sonic",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -717,7 +717,7 @@
       "model_id": "Nova Sonic 2.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -745,7 +745,7 @@
       "model_id": "Titan Embeddings G1 Image",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -774,7 +774,7 @@
       "model_id": "Titan Embeddings G1 Text",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -797,7 +797,7 @@
       "model_id": "Titan Text G1 Express",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -841,7 +841,7 @@
       "model_id": "Titan Text G1 Lite",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -879,7 +879,7 @@
       "model_id": "Titan Text G1 Premier",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -901,7 +901,7 @@
       "model_id": "TitanEmbeddingsV2-Text-input",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -1016,7 +1016,7 @@
       "model_id": "Claude 2.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -1037,7 +1037,7 @@
       "model_id": "Claude 2.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -1058,7 +1058,7 @@
       "model_id": "Claude 3 Haiku",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -1111,7 +1111,7 @@
       "model_id": "Claude 3 Sonnet",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1383,7 +1383,7 @@
       "model_id": "Claude Fable 5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1471,7 +1471,7 @@
       "model_id": "Claude Fable 5.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1563,7 +1563,7 @@
       "model_id": "Claude Fable 5.2",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1654,7 +1654,7 @@
       "model_id": "Claude Haiku 4.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1742,7 +1742,7 @@
       "model_id": "Claude Haiku 5.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1834,7 +1834,7 @@
       "model_id": "Claude Instant",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -1887,7 +1887,7 @@
       "model_id": "Claude Mythos 5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1909,7 +1909,7 @@
       "model_id": "Claude Mythos 5.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -1996,7 +1996,7 @@
       "model_id": "Claude Mythos 5.2",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2154,7 +2154,7 @@
       "model_id": "Claude Opus 4.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -2180,7 +2180,7 @@
       "model_id": "Claude Opus 4.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -2254,7 +2254,7 @@
       "model_id": "Claude Opus 4.6",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2342,7 +2342,7 @@
       "model_id": "Claude Opus 4.7",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2430,7 +2430,7 @@
       "model_id": "Claude Opus 4.8",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2522,7 +2522,7 @@
       "model_id": "Claude Opus 5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2614,7 +2614,7 @@
       "model_id": "Claude Opus 5.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2698,6 +2698,97 @@
       "paths": [
         "global-cris",
         "in-region",
+        "regional-cris"
+      ]
+    },
+    "Anthropic\u0001Claude Opus 5.6": {
+      "provider": "Anthropic",
+      "model_id": "Claude Opus 5.6",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "af-south-1",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "il-central-1",
+        "me-central-1",
+        "me-south-1",
+        "mx-central-1",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-gov-east-1",
+        "us-gov-west-1",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "complete_regions": [
+        "af-south-1",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "il-central-1",
+        "me-central-1",
+        "me-south-1",
+        "mx-central-1",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-gov-east-1",
+        "us-gov-west-1",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "paths": [
+        "global-cris",
         "regional-cris"
       ]
     },
@@ -2797,7 +2888,7 @@
       "model_id": "Claude Sonnet 4.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -2887,7 +2978,7 @@
       "model_id": "Claude Sonnet 4.6",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -2975,7 +3066,7 @@
       "model_id": "Claude Sonnet 5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3067,7 +3158,7 @@
       "model_id": "Claude Sonnet 5.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3154,12 +3245,103 @@
         "regional-cris"
       ]
     },
+    "Anthropic\u0001Claude Sonnet 5.6": {
+      "provider": "Anthropic",
+      "model_id": "Claude Sonnet 5.6",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "af-south-1",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "il-central-1",
+        "me-central-1",
+        "me-south-1",
+        "mx-central-1",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-gov-east-1",
+        "us-gov-west-1",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "complete_regions": [
+        "af-south-1",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "il-central-1",
+        "me-central-1",
+        "me-south-1",
+        "mx-central-1",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-gov-east-1",
+        "us-gov-west-1",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "paths": [
+        "global-cris",
+        "regional-cris"
+      ]
+    },
     "Cohere\u0001Cohere Command R": {
       "provider": "Cohere",
       "model_id": "Cohere Command R",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3183,7 +3365,7 @@
       "model_id": "Cohere Command R+",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3207,7 +3389,7 @@
       "model_id": "Cohere Embed 3 Model - English",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3238,7 +3420,7 @@
       "model_id": "Cohere Embed 4 Model",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3280,7 +3462,7 @@
       "model_id": "Cohere Embed Model 3 - Multilingual",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3311,7 +3493,7 @@
       "model_id": "Cohere Generate Model - Command",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3335,7 +3517,7 @@
       "model_id": "Cohere Generate Model - Command-Light",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3359,7 +3541,7 @@
       "model_id": "DeepSeek V3.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3396,7 +3578,7 @@
       "model_id": "DeepSeek v3.2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3437,7 +3619,7 @@
       "model_id": "R1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3463,7 +3645,7 @@
       "model_id": "Gemma 3 12B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3510,7 +3692,7 @@
       "model_id": "Gemma 3 27B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3557,7 +3739,7 @@
       "model_id": "Gemma 3 4B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3604,7 +3786,7 @@
       "model_id": "Gemma 4 26B A4B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3635,7 +3817,7 @@
       "model_id": "Gemma 4 31B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3666,7 +3848,7 @@
       "model_id": "Gemma 4 E2B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3697,7 +3879,7 @@
       "model_id": "Llama 3 70B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3729,7 +3911,7 @@
       "model_id": "Llama 3 8B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3761,7 +3943,7 @@
       "model_id": "Llama 3.1 405B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -3786,7 +3968,7 @@
       "model_id": "Llama 3.1 405B Latency Optimized",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3808,7 +3990,7 @@
       "model_id": "Llama 3.1 70B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3835,7 +4017,7 @@
       "model_id": "Llama 3.1 70B Latency Optimized",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3861,7 +4043,7 @@
       "model_id": "Llama 3.1 8B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -3888,7 +4070,7 @@
       "model_id": "Llama 3.2 11B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -3914,7 +4096,7 @@
       "model_id": "Llama 3.2 1B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -3946,7 +4128,7 @@
       "model_id": "Llama 3.2 3B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -3978,7 +4160,7 @@
       "model_id": "Llama 3.2 90B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "legacy"
       ],
@@ -4004,7 +4186,7 @@
       "model_id": "Llama 3.3 70B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4031,7 +4213,7 @@
       "model_id": "Llama 4 Maverick 17B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4059,7 +4241,7 @@
       "model_id": "Llama 4 Scout 17B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4087,7 +4269,7 @@
       "model_id": "Meta Llama 2 Chat 13B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4111,7 +4293,7 @@
       "model_id": "Meta Llama 2 Chat 70B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4135,7 +4317,7 @@
       "model_id": "Minimax M2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4181,7 +4363,7 @@
       "model_id": "MiniMax M2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4221,7 +4403,7 @@
       "model_id": "Minimax M2.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4267,7 +4449,7 @@
       "model_id": "MiniMax M2.1",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4313,7 +4495,7 @@
       "model_id": "MiniMax M2.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4359,7 +4541,7 @@
       "model_id": "MiniMax M2.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4405,7 +4587,7 @@
       "model_id": "Devstral 2 123B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4451,7 +4633,7 @@
       "model_id": "Magistral Small 1.2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4491,7 +4673,7 @@
       "model_id": "Ministral 14B 3.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4531,7 +4713,7 @@
       "model_id": "Ministral 3B 3.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4571,7 +4753,7 @@
       "model_id": "Ministral 8B 3.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4611,7 +4793,7 @@
       "model_id": "Mistral Large 3",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4645,7 +4827,7 @@
       "model_id": "Voxtral Mini 1.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4685,7 +4867,7 @@
       "model_id": "Voxtral Small 1.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4725,7 +4907,7 @@
       "model_id": "Devstral",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4771,7 +4953,7 @@
       "model_id": "Magistral Small 1.2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4817,7 +4999,7 @@
       "model_id": "Ministral 14B 3.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4863,7 +5045,7 @@
       "model_id": "Ministral 3B 3.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4909,7 +5091,7 @@
       "model_id": "Ministral 8B 3.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4955,7 +5137,7 @@
       "model_id": "Mistral 7B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -4993,7 +5175,7 @@
       "model_id": "Mistral Large",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5031,7 +5213,7 @@
       "model_id": "Mistral Large 2407",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5053,7 +5235,7 @@
       "model_id": "Mistral Large 3",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5099,7 +5281,7 @@
       "model_id": "Mistral Small",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5121,7 +5303,7 @@
       "model_id": "Mixtral 8x7B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5159,7 +5341,7 @@
       "model_id": "Pixtral Large 25.02",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5193,7 +5375,7 @@
       "model_id": "Voxtral Mini 1.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5239,7 +5421,7 @@
       "model_id": "Voxtral Small 1.0",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5285,7 +5467,7 @@
       "model_id": "Kimi K2 Thinking",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5332,7 +5514,7 @@
       "model_id": "Kimi K2.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5373,7 +5555,7 @@
       "model_id": "Kimi K3",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5459,7 +5641,7 @@
       "model_id": "Kimi K3.1 Pro - Highspeed",
       "active": true,
       "first_seen": "20261106184538",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5545,7 +5727,7 @@
       "model_id": "Nemotron Nano 3 30B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5595,7 +5777,7 @@
       "model_id": "NVIDIA Nemotron 3 Nano 30B A3B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5631,7 +5813,7 @@
       "model_id": "NVIDIA Nemotron 3 Super 120B A12B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5681,7 +5863,7 @@
       "model_id": "NVIDIA Nemotron 3 Super 120B A12B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5723,7 +5905,7 @@
       "model_id": "NVIDIA Nemotron Nano 2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5773,7 +5955,7 @@
       "model_id": "NVIDIA Nemotron Nano 2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5809,7 +5991,7 @@
       "model_id": "NVIDIA Nemotron Nano 2 VL",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5859,7 +6041,7 @@
       "model_id": "NVIDIA Nemotron Nano 2 VL",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5885,6 +6067,102 @@
         "us-gov-east-1",
         "us-gov-west-1",
         "us-west-2"
+      ],
+      "paths": [
+        "in-region"
+      ]
+    },
+    "OpenAI\u0001[AWS GovCloud (US)] OpenAI GPT-5.4": {
+      "provider": "OpenAI",
+      "model_id": "[AWS GovCloud (US)] OpenAI GPT-5.4",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "complete_regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "paths": [
+        "in-region"
+      ]
+    },
+    "OpenAI\u0001[AWS GovCloud (US)] OpenAI GPT-5.6 Cyber": {
+      "provider": "OpenAI",
+      "model_id": "[AWS GovCloud (US)] OpenAI GPT-5.6 Cyber",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "complete_regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "paths": [
+        "in-region"
+      ]
+    },
+    "OpenAI\u0001[AWS GovCloud (US)] OpenAI GPT-5.6 Luna": {
+      "provider": "OpenAI",
+      "model_id": "[AWS GovCloud (US)] OpenAI GPT-5.6 Luna",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "complete_regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "paths": [
+        "in-region"
+      ]
+    },
+    "OpenAI\u0001[AWS GovCloud (US)] OpenAI GPT-5.6 Terra": {
+      "provider": "OpenAI",
+      "model_id": "[AWS GovCloud (US)] OpenAI GPT-5.6 Terra",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
+      ],
+      "complete_regions": [
+        "us-gov-east-1",
+        "us-gov-west-1"
       ],
       "paths": [
         "in-region"
@@ -5956,7 +6234,7 @@
       "model_id": "GPT 5.4",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -5981,7 +6259,7 @@
       "model_id": "GPT OSS 120B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -6033,7 +6311,7 @@
       "model_id": "GPT OSS 20B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -6085,7 +6363,7 @@
       "model_id": "GPT OSS Safeguard 120B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -6126,7 +6404,7 @@
       "model_id": "GPT OSS Safeguard 20B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7306,7 +7584,7 @@
       "model_id": "OpenAI Daybreak Blue: GPT-5.6 Sol",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7328,7 +7606,7 @@
       "model_id": "OpenAI Daybreak Blue: GPT-6 Luna",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7412,7 +7690,7 @@
       "model_id": "OpenAI Daybreak Blue: GPT-6 Sol",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7496,7 +7774,7 @@
       "model_id": "OpenAI Daybreak Red: GPT-5.6 Cyber",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7521,11 +7799,96 @@
       "model_id": "OpenAI Daybreak Red: GPT-6 Cyber",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
       "sources": [
+        "offer-abfm"
+      ],
+      "regions": [
+        "af-south-1",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "il-central-1",
+        "mx-central-1",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "complete_regions": [
+        "af-south-1",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "il-central-1",
+        "mx-central-1",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "paths": [
+        "global-cris",
+        "in-region",
+        "regional-cris"
+      ]
+    },
+    "OpenAI\u0001OpenAI Daybreak Red: GPT-6.2 Cyber": {
+      "provider": "OpenAI",
+      "model_id": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+      "active": true,
+      "first_seen": "20261223182958",
+      "last_seen": "20261223182958",
+      "statuses": [
+        "ga"
+      ],
+      "sources": [
+        "english-model-card",
         "offer-abfm"
       ],
       "regions": [
@@ -7605,7 +7968,7 @@
       "model_id": "OpenAI GPT-5.4",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7631,7 +7994,7 @@
       "model_id": "OpenAI GPT-5.5",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7656,7 +8019,7 @@
       "model_id": "OpenAI GPT-5.6 Luna",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7743,7 +8106,7 @@
       "model_id": "OpenAI GPT-5.6 Sol",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7826,7 +8189,7 @@
       "model_id": "OpenAI GPT-5.6 Terra",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7913,7 +8276,7 @@
       "model_id": "OpenAI GPT-6 Astra",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -7998,7 +8361,7 @@
       "model_id": "OpenAI GPT-6 Luna",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8083,7 +8446,7 @@
       "model_id": "OpenAI GPT-6 Sol",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8168,7 +8531,7 @@
       "model_id": "OpenAI GPT-6.1 Sol",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8253,7 +8616,7 @@
       "model_id": "OpenAI GPT-6.1 Terra",
       "active": true,
       "first_seen": "20261109224312",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8338,7 +8701,7 @@
       "model_id": "OpenAI GPT-6.2 Astra",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8372,7 +8735,6 @@
         "eu-west-2",
         "eu-west-3",
         "il-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -8406,7 +8768,6 @@
         "eu-west-2",
         "eu-west-3",
         "il-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -8425,7 +8786,7 @@
       "model_id": "OpenAI GPT-6.2 Sol",
       "active": true,
       "first_seen": "20261201175412",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8459,7 +8820,6 @@
         "eu-west-2",
         "eu-west-3",
         "il-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -8493,7 +8853,6 @@
         "eu-west-2",
         "eu-west-3",
         "il-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -8512,7 +8871,7 @@
       "model_id": "OpenAI GPT-6.3 Astra",
       "active": true,
       "first_seen": "20261212000453",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8546,7 +8905,6 @@
         "eu-west-2",
         "eu-west-3",
         "il-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -8580,7 +8938,6 @@
         "eu-west-2",
         "eu-west-3",
         "il-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -8599,7 +8956,7 @@
       "model_id": "Qwen3 235B A22B 2507",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8640,7 +8997,7 @@
       "model_id": "Qwen3 32B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8687,7 +9044,7 @@
       "model_id": "Qwen3 Coder 30B A3B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8734,7 +9091,7 @@
       "model_id": "Qwen3 Coder 480B A35B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8770,7 +9127,7 @@
       "model_id": "Qwen3 Coder Next",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8815,7 +9172,7 @@
       "model_id": "Qwen3 Next 80B A3B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8856,7 +9213,7 @@
       "model_id": "Qwen3 VL 235B A22B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8897,7 +9254,7 @@
       "model_id": "TwelveLabs Pegasus 1.2",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8947,7 +9304,7 @@
       "model_id": "TwelveLabs Pegasus 1.5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -8999,7 +9356,7 @@
       "model_id": "Palmyra Vision 7B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9025,7 +9382,7 @@
       "model_id": "Palmyra X4",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9055,7 +9412,7 @@
       "model_id": "Palmyra X5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9085,7 +9442,7 @@
       "model_id": "Writer Palmyra Vision 7B",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9131,7 +9488,7 @@
       "model_id": "Grok 4.3",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9159,7 +9516,7 @@
       "model_id": "Grok 4.6",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9246,7 +9603,7 @@
       "model_id": "Grok 4.7",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9329,7 +9686,7 @@
       "model_id": "GLM 4.7",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9370,7 +9727,7 @@
       "model_id": "GLM 4.7 Flash",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9417,7 +9774,7 @@
       "model_id": "GLM 5",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9460,7 +9817,7 @@
       "model_id": "GLM 5.3",
       "active": true,
       "first_seen": "20261016210806",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
@@ -9543,7 +9900,7 @@
       "model_id": "GLM 5.4",
       "active": true,
       "first_seen": "20261204184017",
-      "last_seen": "20261218213014",
+      "last_seen": "20261223182958",
       "statuses": [
         "ga"
       ],
